@@ -51,3 +51,9 @@ Launch Jupyter:
     jupyter notebook
 
 Open `coursework.ipynb` and run all cells sequentially.
+
+## Author
+
+Fernando Campos
+Computer Science with Artificial Intelligence
+Coventry University
